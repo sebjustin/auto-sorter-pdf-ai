@@ -1,0 +1,33 @@
+#sudo apt install poppler-utils python3-pip
+
+
+#pip install sentence-transformers scikit-learn tqdm numpy
+
+nowe
+
+sudo apt install python3-venv python3-full
+
+2?? Utwórz œrodowisko
+
+W katalogu projektu:
+
+python3 -m venv venv
+
+3?? Aktywuj
+
+source venv/bin/activate
+
+Powinno pokazaæ:
+
+(venv) user@host:~
+
+4?? Teraz instaluj pakiety
+
+pip install sentence-transformers scikit-learn tqdm numpy
+
+Teraz zadzia³a normalnie ??
+5?? Uruchamianie skryptu
+
+Z aktywnym venv:
+
+python auto_sorter.py
